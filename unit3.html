@@ -1,0 +1,103 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Unit 3: Cellular Energetics – AP Bio</title><link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({startOnLoad:true,theme:'dark'});</script></head><body>
+<div id="menu-toggle" class="menu-toggle">☰</div><aside id="sidebar" class="sidebar"></aside>
+<div class="main-content"><div class="page active">
+<p><span class="badge amber">Unit 3</span></p>
+<h1 class="page-title">Cellular Energetics</h1>
+<p class="page-subtitle">12–16% of exam. Enzyme structure/function, thermodynamics, photosynthesis, and cellular respiration.</p>
+
+<h2>⚡ Cellular Energy & Thermodynamics</h2>
+<div class="concept-box green"><h4>Laws of Thermodynamics</h4>
+<p><strong>1st Law (Conservation of Energy):</strong> Energy cannot be created or destroyed, only transformed. (e.g., Light energy → Chemical energy in glucose).<br>
+<strong>2nd Law (Entropy):</strong> Every energy transfer increases the entropy (disorder) of the universe. Heat is always lost during energy conversions.</p>
+<p><strong>Note on Biological Order:</strong> Cells are highly ordered. To maintain this order and fight entropy, cells require a constant input of energy. If energy input stops, the cell dies.</p>
+</div>
+
+<div class="card-grid">
+<div class="card"><div class="card-header"><div class="card-icon amber">🔄</div><h4>Energy Coupling</h4></div>
+<p>Cells manage energy resources via <strong>energy coupling</strong>: using an exergonic (energy-releasing, ΔG < 0) process to drive an endergonic (energy-requiring, ΔG > 0) one. ATP hydrolysis is the primary exergonic reaction used to power cellular work.</p></div>
+</div>
+
+<h2>🔧 Structure and Function of Enzymes</h2>
+<div class="card-grid">
+<div class="card"><div class="card-header"><div class="card-icon purple">🧩</div><h4>Active Site Mechanics</h4></div>
+<p>Enzymes are biological catalysts (usually proteins) that speed up reactions by lowering the <strong>activation energy (Ea)</strong>. They do NOT change the free energy (ΔG) of the reaction.</p>
+<p>The <strong>active site</strong> has a specific shape and charge that physically interacts with the substrate. The <strong>Induced Fit Model</strong> states that the active site changes shape slightly upon substrate binding to create a tighter fit.</p></div>
+<div class="card"><div class="card-header"><div class="card-icon red">🌡️</div><h4>Environmental Impacts</h4></div>
+<ul>
+<li><strong>Temperature:</strong> As temp increases, reaction rate increases due to more collisions. However, past the <em>optimal temperature</em>, the enzyme <strong>denatures</strong> (H-bonds break, 3D shape is lost) and rate drops to zero.</li>
+<li><strong>pH:</strong> Changes in pH outside the optimal range alter the charge of amino acid R-groups, disrupting H-bonds and ionic bonds, causing denaturation.</li>
+<li><strong>Substrate Concentration:</strong> Adding more substrate increases the rate until all active sites are occupied (saturation point / Vmax).</li>
+</ul></div>
+</div>
+
+<h3>Enzyme Inhibition and Regulation</h3>
+<div class="table-wrapper"><table>
+<thead><tr><th>Type</th><th>Binding Site</th><th>Effect</th><th>Can it be overcome by adding substrate?</th></tr></thead>
+<tbody>
+<tr><td><strong>Competitive</strong></td><td>Active Site</td><td>Physically blocks substrate from entering.</td><td><strong>Yes</strong> (outcompetes the inhibitor)</td></tr>
+<tr><td><strong>Noncompetitive (Allosteric)</strong></td><td>Allosteric Site</td><td>Changes the shape of the active site so substrate cannot bind.</td><td><strong>No</strong></td></tr>
+</tbody></table></div>
+
+<h2>☀️ The Process of Photosynthesis</h2>
+<p>Photosynthesis evolved first in prokaryotes (cyanobacteria). Evidence suggests eukaryotic photosynthesis originated from endosymbiosis.</p>
+<div class="diagram-box"><div class="mermaid">
+graph TD
+subgraph LR["Light-Dependent Reactions (Thylakoid Membrane)"]
+A["H₂O"] -->|"Photolysis"| B["O₂ + H⁺ + e⁻"]
+C["Light"] --> D["Photosystem II"]
+D --> E["ETC (Pumps H⁺)"]
+E -->|"Chemiosmosis"| F["ATP Synthase → ATP"]
+E --> H["Photosystem I"]
+H --> I["NADP⁺ reductase → NADPH"]
+end
+subgraph Calvin["Calvin Cycle (Stroma)"]
+K["CO₂"] -->|"RuBisCO fixes C"| L["3-PGA"]
+L -->|"Uses ATP & NADPH"| M["G3P (Sugar)"]
+end
+F --> Calvin
+I --> Calvin
+</div><span class="caption">Light energy is converted to ATP/NADPH, which power the synthesis of sugar.</span></div>
+
+<div class="concept-box blue"><h4>Key Steps of Photosynthesis</h4>
+<ol>
+<li><strong>Photosystem II & Photolysis:</strong> Light excites electrons. Water is split to replace these electrons, releasing <strong>O₂ as a byproduct</strong>.</li>
+<li><strong>Electron Transport Chain (ETC):</strong> Excited electrons move through the ETC, powering proteins to pump H⁺ into the thylakoid lumen, creating a proton gradient.</li>
+<li><strong>Photosystem I:</strong> Electrons are re-excited by light and used to reduce NADP⁺ to NADPH.</li>
+<li><strong>ATP Synthesis:</strong> H⁺ flows back into the stroma through ATP Synthase (chemiosmosis), producing ATP.</li>
+<li><strong>Calvin Cycle:</strong> In the stroma, the enzyme <strong>RuBisCO</strong> incorporates CO₂ into organic molecules (carbon fixation). ATP and NADPH are consumed to produce the 3-carbon sugar G3P.</li>
+</ol></div>
+
+<h2>🔥 The Process of Cellular Respiration</h2>
+<div class="diagram-box"><div class="mermaid">
+graph LR
+A["Glycolysis<br>(Cytosol)"] -->|"2 Pyruvate"| B["Krebs Cycle<br>(Mito. Matrix)"]
+B -->|"NADH / FADH₂"| C["Electron Transport Chain<br>(Inner Membrane)"]
+A -.->|"2 ATP"| D
+B -.->|"2 ATP"| D
+C -.->|"~30-34 ATP"| D["Total ATP"]
+</div><span class="caption">Aerobic respiration systematically strips electrons from glucose to power ATP synthesis.</span></div>
+<div class="card-grid" style="margin-bottom: 2rem;">
+    <div class="glass-card" style="text-align: center;">
+        <h4>Cellular Respiration Process</h4>
+        <img src="images/cellular_respiration.png" alt="Cellular Respiration Diagram" style="max-width: 100%; border-radius: var(--radius); margin-top: 1rem;">
+    </div>
+</div>
+
+<div class="card-grid">
+<div class="card"><div class="card-header"><div class="card-icon blue">1️⃣</div><h4>Glycolysis</h4></div>
+<p>Occurs in the cytosol. Does NOT require oxygen. Breaks 1 Glucose (6C) into 2 Pyruvate (3C). Yields a net of 2 ATP and 2 NADH. Present in all living organisms (evidence of common ancestry).</p></div>
+<div class="card"><div class="card-header"><div class="card-icon amber">2️⃣</div><h4>Krebs Cycle (Citric Acid Cycle)</h4></div>
+<p>Occurs in the mitochondrial matrix. Pyruvate is oxidized into Acetyl-CoA, then enters the cycle. Completes the breakdown of glucose. Releases CO₂ as a byproduct. Produces 2 ATP, but more importantly, loads electrons onto NAD⁺ and FAD to make <strong>NADH and FADH₂</strong>.</p></div>
+<div class="card"><div class="card-header"><div class="card-icon red">3️⃣</div><h4>Oxidative Phosphorylation (ETC)</h4></div>
+<p>Occurs on the inner mitochondrial membrane. NADH and FADH₂ drop off electrons. As electrons pass down the ETC, energy is used to pump H⁺ into the intermembrane space. <strong>Oxygen is the final electron acceptor</strong> (combines with H⁺ and e⁻ to form H₂O). H⁺ flows back through ATP Synthase, creating massive amounts of ATP.</p></div>
+<div class="card"><div class="card-header"><div class="card-icon purple">❄️</div><h4>Decoupling & Fitness</h4></div>
+<p>In some organisms (like hibernating bears or human infants), oxidative phosphorylation can be "decoupled" from electron transport. Instead of generating ATP, the energy from the proton gradient is released entirely as <strong>heat</strong> (via proteins like thermogenin in brown fat) to maintain body temperature.</p></div>
+</div>
+
+<h2>🫧 Fermentation</h2>
+<p>When Oxygen is absent, the ETC shuts down. Fermentation allows glycolysis to continue by oxidizing NADH back into NAD⁺. It produces only 2 ATP per glucose. Types: <strong>Lactic Acid Fermentation</strong> (muscle cells, bacteria) and <strong>Alcoholic Fermentation</strong> (yeast, produces CO₂ and ethanol).</p>
+
+</div></div><script src="nav.js"></script></body></html>

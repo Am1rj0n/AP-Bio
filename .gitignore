@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Large PDF files (source)
+AP-Biology-Study-Guide.pdf
+study_guide.txt
+
+# Images folder is needed for the site
+# but we might want to ignore other temp files if any

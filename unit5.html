@@ -1,0 +1,88 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Unit 5: Heredity – AP Bio</title><link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({startOnLoad:true,theme:'dark'});</script></head><body>
+<div id="menu-toggle" class="menu-toggle">☰</div><aside id="sidebar" class="sidebar"></aside>
+<div class="main-content"><div class="page active">
+<p><span class="badge blue">Unit 5</span></p>
+<h1 class="page-title">Heredity</h1>
+<p class="page-subtitle">8–11% of exam. Meiosis, Mendelian/Non-Mendelian Genetics, and Environmental Effects.</p>
+
+<h2>🔀 Meiosis and Genetic Diversity</h2>
+<p>Meiosis ensures that sexually reproducing organisms maintain their diploid chromosome number across generations while maximizing genetic diversity.</p>
+<div class="diagram-box"><div class="mermaid">
+graph TD
+A["Diploid Germ Cell (2n)"] -->|"Interphase: DNA Replicates"| B["Prophase I: Synapsis & Crossing Over"]
+B -->|"Metaphase I: Independent Assortment"| C["Meiosis I (Reductional)"]
+C --> D["2 Haploid Cells (n)"]
+D -->|"Chromatids Separate"| E["Meiosis II (Equational)"]
+E --> F["4 Genetically Unique Haploid Gametes (n)"]
+</div></div>
+
+<div class="card-grid">
+<div class="card"><div class="card-header"><div class="card-icon cyan">🧬</div><h4>Sources of Genetic Variation</h4></div>
+<ol>
+<li><strong>Crossing Over (Prophase I):</strong> Homologous chromosomes pair up (synapsis) to form tetrads. Non-sister chromatids exchange segments of DNA at chiasmata, creating recombinant chromosomes with new combinations of alleles.</li>
+<li><strong>Independent Assortment (Metaphase I):</strong> Homologous pairs line up randomly at the metaphase plate. The maternal or paternal chromosome can face either pole. In humans, this alone creates 2²³ (over 8 million) possible combinations.</li>
+<li><strong>Random Fertilization:</strong> Any sperm can fuse with any egg. 8 million x 8 million = over 70 trillion diploid combinations, ignoring crossing over!</li>
+</ol></div>
+</div>
+
+<h2>📊 Mendelian Genetics</h2>
+<div class="concept-box blue"><h4>Mendel's Laws</h4>
+<p><strong>1. Law of Segregation:</strong> The two alleles for a heritable character segregate (separate) during gamete formation and end up in different gametes. (Explained by the separation of homologous chromosomes in Anaphase I).<br>
+<strong>2. Law of Independent Assortment:</strong> Two or more genes assort independently of each other during gamete formation. <em>Condition:</em> This ONLY applies to genes on different chromosomes or genes very far apart on the same chromosome.</p></div>
+
+<div class="table-wrapper"><table>
+<thead><tr><th>Cross Type</th><th>Parents</th><th>Phenotypic Ratio Expected</th></tr></thead>
+<tbody>
+<tr><td><strong>Monohybrid Cross</strong></td><td>Aa × Aa</td><td>3 : 1 (Dominant : Recessive)</td></tr>
+<tr><td><strong>Testcross</strong></td><td>Aa × aa</td><td>1 : 1</td></tr>
+<tr><td><strong>Dihybrid Cross</strong></td><td>AaBb × AaBb</td><td>9 : 3 : 3 : 1</td></tr>
+<tr><td><strong>Dihybrid Testcross</strong></td><td>AaBb × aabb</td><td>1 : 1 : 1 : 1 (If unlinked)</td></tr>
+</tbody></table></div>
+<div class="card-grid" style="margin-top: 2rem; margin-bottom: 2rem;">
+    <div class="glass-card" style="text-align: center;">
+        <h4>Punnett Square Example</h4>
+        <img src="images/punnett_square.png" alt="Punnett Square Diagram" style="max-width: 100%; border-radius: var(--radius); margin-top: 1rem;">
+    </div>
+</div>
+
+<h2>🎨 Non-Mendelian Inheritance</h2>
+<p>Many traits do not follow simple Mendelian dominant/recessive rules.</p>
+<div class="card-grid">
+<div class="card"><div class="card-header"><div class="card-icon pink">🌸</div><h4>Incomplete & Codominance</h4></div>
+<ul>
+<li><strong>Incomplete Dominance:</strong> Heterozygote shows an intermediate "blended" phenotype. Example: Red × White = Pink snapdragons.</li>
+<li><strong>Codominance:</strong> Both alleles are fully expressed. Example: Blood type AB (Both A and B antigens are present), Roan cattle (red and white hairs).</li>
+<li><strong>Multiple Alleles:</strong> A gene has more than two alleles in the population. Example: ABO blood groups (Iᴬ, Iᴮ, i).</li>
+</ul></div>
+<div class="card"><div class="card-header"><div class="card-icon purple">🧬</div><h4>Linkage & Sex-Linked</h4></div>
+<ul>
+<li><strong>Linked Genes:</strong> Genes located close together on the same chromosome tend to be inherited together. They do NOT independently assort. Crossing over can occasionally separate them. A recombination frequency &lt; 50% indicates linkage.</li>
+<li><strong>Sex-Linked Traits:</strong> Genes located on sex chromosomes (usually the X chromosome). Males are hemizygous (XY) and will express whatever recessive allele they inherit from their mother. Examples: Color blindness, Hemophilia.</li>
+</ul></div>
+<div class="card"><div class="card-header"><div class="card-icon amber">🧩</div><h4>Complex Traits</h4></div>
+<ul>
+<li><strong>Polygenic Inheritance:</strong> Two or more genes have an additive effect on a single phenotypic character, resulting in continuous variation (a bell curve). Examples: Human skin color, height.</li>
+<li><strong>Epistasis:</strong> The phenotypic expression of one gene alters that of a second gene. Example: Coat color in Labradors (one gene determines pigment color, another determines if pigment is deposited at all).</li>
+</ul></div>
+<div class="card"><div class="card-header"><div class="card-icon green">🌿</div><h4>Extranuclear Inheritance</h4></div>
+<p>Mitochondria and chloroplasts contain their own circular DNA. These organelles are inherited strictly <strong>maternally</strong>. In humans, all mitochondrial DNA comes from the mother's egg. Mitochondrial diseases are passed from an affected mother to ALL of her children.</p></div>
+</div>
+
+<h2>🌍 Environmental Effects on Phenotype</h2>
+<div class="concept-box green"><h4>Phenotypic Plasticity</h4>
+<p>The genotype provides a blueprint, but the environment can influence the expression of traits. Phenotypic plasticity is the ability of an organism to change its phenotype in response to changes in the environment.</p>
+<ul>
+<li><strong>Hydrangea Flowers:</strong> The same genotype will produce blue flowers in acidic soil and pink flowers in basic soil.</li>
+<li><strong>Seasonal Fur Color:</strong> Arctic foxes and snowshoe hares change their fur color based on temperature and photoperiod (white in winter for camouflage, brown in summer).</li>
+<li><strong>Human Height/Weight:</strong> Heavily influenced by nutrition and environment despite strong genetic components.</li>
+</ul>
+<p><em>Exam Tip:</em> Look for experiments where clones or identical twins are raised in different environments. Differences are due to environment, not genetics.</p>
+</div>
+
+<h2>⚠️ Chromosomal Abnormalities</h2>
+<p><strong>Nondisjunction:</strong> Homologous chromosomes fail to separate in Meiosis I, or sister chromatids fail to separate in Meiosis II. Results in aneuploidy (abnormal chromosome number). Examples: Trisomy 21 (Down Syndrome), XXY (Klinefelter Syndrome).</p>
+
+</div></div><script src="nav.js"></script></body></html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Formulas &amp; Cheat Sheet – AP Bio</title><link rel="stylesheet" href="styles.css"></head><body>
+<div id="menu-toggle" class="menu-toggle">☰</div><aside id="sidebar" class="sidebar"></aside>
+<div class="main-content"><div class="page active">
+<h1 class="page-title">🧮 Formulas &amp; Cheat Sheet</h1>
+<p class="page-subtitle">Every formula on the AP Exam with worked examples. You don't memorize these — you master applying them.</p>
+
+<h2>📐 Hardy-Weinberg Equilibrium</h2>
+<div class="card">
+<p><span class="formula-code">p + q = 1</span> &nbsp;&nbsp; <span class="formula-code">p² + 2pq + q² = 1</span></p>
+<ul><li><strong>p</strong> = dominant allele freq | <strong>q</strong> = recessive allele freq</li>
+<li><strong>p²</strong> = homozygous dominant | <strong>2pq</strong> = heterozygous | <strong>q²</strong> = homozygous recessive</li></ul>
+<div class="concept-box amber"><h4>Worked Example</h4>
+<p>16% show recessive phenotype → q² = 0.16 → q = 0.4 → p = 0.6 → Heterozygous = 2(0.6)(0.4) = <strong>48%</strong></p></div>
+<div class="concept-box"><h4>5 Conditions for Equilibrium (memorize!)</h4>
+<p>1. No mutation 2. Random mating 3. No natural selection 4. Large population 5. No gene flow. If ANY is violated → population IS evolving.</p></div>
+</div>
+
+<h2>💧 Water Potential (Ψ)</h2>
+<div class="card">
+<p><span class="formula-code">Ψ = Ψp + Ψs</span> &nbsp;&nbsp; <span class="formula-code">Ψs = −iCRT</span></p>
+<div class="table-wrapper"><table>
+<thead><tr><th>Variable</th><th>Meaning</th><th>Notes</th></tr></thead><tbody>
+<tr><td>Ψp</td><td>Pressure potential</td><td>0 in open container; positive in turgid cells</td></tr>
+<tr><td>Ψs</td><td>Solute potential</td><td>Always ≤ 0 (negative or zero for pure water)</td></tr>
+<tr><td>i</td><td>Ionization constant</td><td>Sucrose=1, NaCl=2, CaCl₂=3</td></tr>
+<tr><td>C</td><td>Molar concentration</td><td>mol/L</td></tr>
+<tr><td>R</td><td>Pressure constant</td><td>0.0831 L·bar/mol·K</td></tr>
+<tr><td>T</td><td>Temperature (Kelvin)</td><td>°C + 273</td></tr>
+</tbody></table></div>
+<div class="concept-box green"><h4>Worked Example</h4>
+<p>0.5M sucrose, 25°C, open beaker: Ψp = 0. Ψs = −(1)(0.5)(0.0831)(298) = −12.38 bars. Ψ = <strong>−12.38 bars</strong>. Water moves from high Ψ → low Ψ (into this solution from pure water).</p></div>
+<div class="concept-box pink"><h4>Key Rule</h4><p>Water ALWAYS moves from <strong>high water potential to low water potential</strong> (more negative). More solute = more negative Ψs = lower Ψ.</p></div>
+</div>
+
+<h2>📊 Chi-Square (χ²)</h2>
+<div class="card">
+<p><span class="formula-code">χ² = Σ (o − e)² / e</span></p>
+<ul><li><strong>o</strong> = observed | <strong>e</strong> = expected | <strong>df</strong> = categories − 1</li>
+<li>χ² &gt; critical value → <strong>reject</strong> null (significant difference)</li>
+<li>χ² &lt; critical value → <strong>fail to reject</strong> (difference = chance)</li></ul>
+<div class="table-wrapper"><table>
+<thead><tr><th>df</th><th>p=0.05</th><th>p=0.01</th></tr></thead><tbody>
+<tr><td>1</td><td>3.84</td><td>6.64</td></tr><tr><td>2</td><td>5.99</td><td>9.21</td></tr>
+<tr><td>3</td><td>7.81</td><td>11.34</td></tr><tr><td>4</td><td>9.49</td><td>13.28</td></tr>
+<tr><td>5</td><td>11.07</td><td>15.09</td></tr></tbody></table></div>
+<div class="concept-box"><h4>Worked Example</h4>
+<p>Aa × Aa, 100 offspring: 80 dom, 20 rec. Expected 3:1 = 75:25. χ² = (80−75)²/75 + (20−25)²/25 = 0.33 + 1.0 = <strong>1.33</strong>. df=1, critical=3.84. 1.33 &lt; 3.84 → fail to reject. Consistent with 3:1.</p></div>
+</div>
+
+<h2>📈 Population Growth</h2>
+<div class="card">
+<div class="compare-grid">
+<div class="compare-col"><h4>Exponential (J-curve)</h4>
+<p><span class="formula-code">dN/dt = r_max × N</span></p><p>Unlimited resources. No cap.</p></div>
+<div class="compare-col"><h4>Logistic (S-curve)</h4>
+<p><span class="formula-code">dN/dt = r_max × N × (K−N)/K</span></p><p>Approaches K. Max growth at K/2.</p></div>
+</div>
+<div class="concept-box green"><h4>Worked Example</h4>
+<p>N=100, K=500, r=0.5. dN/dt = 0.5 × 100 × (500−100)/500 = 0.5 × 100 × 0.8 = <strong>40 individuals/time</strong>. At K/2 (250): dN/dt = 0.5 × 250 × 0.5 = <strong>62.5</strong> (maximum growth rate).</p></div>
+</div>
+
+<h2>🌿 Simpson's Diversity Index</h2>
+<div class="card">
+<p><span class="formula-code">D = 1 − Σ(n/N)²</span></p>
+<ul><li>n = individuals per species | N = total individuals | Closer to 1 = more diverse</li></ul>
+<div class="concept-box"><h4>Worked Example</h4>
+<p>Community: 30 species A, 20 species B, 50 species C. N=100. D = 1 − [(30/100)² + (20/100)² + (50/100)²] = 1 − [0.09 + 0.04 + 0.25] = 1 − 0.38 = <strong>0.62</strong></p></div>
+</div>
+
+<h2>⚡ Gibbs Free Energy</h2>
+<div class="card">
+<p><span class="formula-code">ΔG = ΔH − TΔS</span></p>
+<ul><li><strong>ΔG &lt; 0:</strong> Exergonic (spontaneous, releases energy) — e.g., cellular respiration</li>
+<li><strong>ΔG &gt; 0:</strong> Endergonic (not spontaneous, requires energy) — e.g., photosynthesis</li>
+<li>Coupled reactions: ATP hydrolysis (exergonic) drives endergonic processes</li></ul>
+</div>
+
+<h2>🔢 Key Numbers to Know</h2>
+<div class="table-wrapper"><table>
+<thead><tr><th>Fact</th><th>Value</th></tr></thead><tbody>
+<tr><td>ATP from 1 glucose (aerobic)</td><td>~30-38 ATP</td></tr>
+<tr><td>ATP from glycolysis only</td><td>2 net ATP</td></tr>
+<tr><td>Energy transfer per trophic level</td><td>~10%</td></tr>
+<tr><td>Total codons</td><td>64 (61 AA + 3 stop)</td></tr>
+<tr><td>Amino acid types</td><td>20</td></tr>
+<tr><td>Human chromosomes</td><td>46 (23 pairs)</td></tr>
+<tr><td>Independent assortment combos</td><td>2²³ = 8,388,608</td></tr>
+<tr><td>Start codon</td><td>AUG (methionine)</td></tr>
+<tr><td>Stop codons</td><td>UAA, UAG, UGA</td></tr>
+<tr><td>DNA base pairing</td><td>A-T (2 H-bonds), G-C (3 H-bonds)</td></tr>
+<tr><td>Water potential of pure water</td><td>0 bars</td></tr>
+</tbody></table></div>
+
+</div></div><script src="nav.js"></script></body></html>

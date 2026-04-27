@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Interactive Tools & Calculators – AP Bio</title><link rel="stylesheet" href="styles.css">
+<style>
+.calc-container { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; margin-bottom: 2rem; }
+.calc-title { color: var(--accent); margin-top: 0; margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+.input-group { margin-bottom: 1rem; }
+.input-group label { display: block; margin-bottom: 0.5rem; color: var(--text-secondary); font-size: 0.9rem; }
+.input-group input { width: 100%; padding: 0.75rem; background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-sm); color: var(--text-primary); font-family: inherit; font-size: 1rem; }
+.input-group input:focus { outline: none; border-color: var(--accent); }
+.calc-btn { background: var(--accent); color: white; border: none; padding: 0.75rem 1.5rem; border-radius: var(--radius-sm); cursor: pointer; font-family: inherit; font-size: 1rem; font-weight: 500; transition: background 200ms; }
+.calc-btn:hover { background: #2563eb; }
+.result-box { margin-top: 1.5rem; padding: 1rem; background: rgba(59, 130, 246, 0.05); border-left: 4px solid var(--accent); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; display: none; }
+.result-box.active { display: block; }
+.result-box h4 { margin-top: 0; color: var(--text-primary); margin-bottom: 0.5rem; }
+.result-row { display: flex; justify-content: space-between; margin-bottom: 0.5rem; border-bottom: 1px solid rgba(255,255,255,0.05); padding-bottom: 0.25rem; }
+.result-row:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.result-val { font-family: monospace; color: var(--accent); font-size: 1.1rem; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 600px) { .grid-2 { grid-template-columns: 1fr; } }
+</style>
+</head><body>
+<div id="menu-toggle" class="menu-toggle">☰</div><aside id="sidebar" class="sidebar"></aside>
+<div class="main-content"><div class="page active">
+<h1 class="page-title">🧮 Interactive Calculators</h1>
+<p class="page-subtitle">Test your math or check your homework with these interactive tools for key AP Biology formulas.</p>
+
+<div class="calc-container">
+<h3 class="calc-title">Hardy-Weinberg Calculator</h3>
+<p style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:1.5rem;">Enter ONE known value to calculate the rest of the population parameters.</p>
+<div class="grid-2">
+<div class="input-group">
+<label for="hw-q2">Frequency of Recessive Phenotype (q²) or Number of Recessive Individuals</label>
+<input type="number" id="hw-q2" placeholder="e.g. 0.16 or 16">
+</div>
+<div class="input-group">
+<label for="hw-pop">Total Population Size (Optional, for individual counts)</label>
+<input type="number" id="hw-pop" placeholder="e.g. 100">
+</div>
+</div>
+<button class="calc-btn" onclick="calcHW()">Calculate H-W</button>
+<div id="hw-result" class="result-box">
+<h4>Results:</h4>
+<div class="result-row"><span>Recessive Allele freq (q):</span> <span class="result-val" id="res-q">-</span></div>
+<div class="result-row"><span>Dominant Allele freq (p):</span> <span class="result-val" id="res-p">-</span></div>
+<div class="result-row"><span>Homozygous Recessive (q²):</span> <span class="result-val" id="res-q2">-</span></div>
+<div class="result-row"><span>Homozygous Dominant (p²):</span> <span class="result-val" id="res-p2">-</span></div>
+<div class="result-row"><span>Heterozygous (2pq):</span> <span class="result-val" id="res-2pq">-</span></div>
+<div id="hw-counts" style="display:none; margin-top:1rem; padding-top:1rem; border-top:1px solid var(--border);">
+<h4 style="font-size:0.9rem; color:var(--text-secondary);">Individual Counts:</h4>
+<div class="result-row"><span>Recessive Individuals:</span> <span class="result-val" id="res-c-q2">-</span></div>
+<div class="result-row"><span>Homoz. Dominant Individuals:</span> <span class="result-val" id="res-c-p2">-</span></div>
+<div class="result-row"><span>Heterozygous Individuals:</span> <span class="result-val" id="res-c-2pq">-</span></div>
+</div>
+</div>
+</div>
+
+<div class="calc-container">
+<h3 class="calc-title">Water Potential (Ψ) Calculator</h3>
+<div class="grid-2">
+<div class="input-group">
+<label for="wp-c">Molar Concentration (C, in mol/L)</label>
+<input type="number" id="wp-c" placeholder="e.g. 0.5" step="0.01">
+</div>
+<div class="input-group">
+<label for="wp-t">Temperature (°C)</label>
+<input type="number" id="wp-t" placeholder="e.g. 25" value="25">
+</div>
+<div class="input-group">
+<label for="wp-i">Ionization Constant (i)</label>
+<select id="wp-i" style="width:100%; padding:0.75rem; background:var(--bg); border:1px solid var(--border); color:var(--text-primary); border-radius:var(--radius-sm); font-size:1rem;">
+<option value="1">1 (Sucrose, Glucose - Covalent)</option>
+<option value="2">2 (NaCl - Ionic)</option>
+<option value="3">3 (CaCl2 - Ionic)</option>
+</select>
+</div>
+<div class="input-group">
+<label for="wp-p">Pressure Potential (Ψp, in bars)</label>
+<input type="number" id="wp-p" placeholder="e.g. 0 (open beaker)" value="0" step="0.1">
+</div>
+</div>
+<button class="calc-btn" onclick="calcWP()" style="background:var(--blue);">Calculate Water Potential</button>
+<div id="wp-result" class="result-box" style="border-color:var(--blue); background:rgba(59,130,246,0.05);">
+<h4>Results:</h4>
+<div class="result-row"><span>Temperature in Kelvin (T):</span> <span class="result-val" id="res-wp-k">-</span></div>
+<div class="result-row"><span>Solute Potential (Ψs = -iCRT):</span> <span class="result-val" id="res-wp-s">-</span></div>
+<div class="result-row"><span>Total Water Potential (Ψ = Ψp + Ψs):</span> <span class="result-val" id="res-wp-tot" style="color:var(--blue); font-weight:bold;">-</span></div>
+</div>
+</div>
+
+<script>
+function calcHW() {
+    let q2Input = document.getElementById('hw-q2').value;
+    let popInput = document.getElementById('hw-pop').value;
+    if(!q2Input) return alert("Please enter a value for q² or number of recessive individuals.");
+    
+    let pop = parseFloat(popInput);
+    let val = parseFloat(q2Input);
+    let q2 = val;
+    
+    // If pop is provided and val > 1, assume val is the count of individuals
+    if(pop && val > 1) {
+        q2 = val / pop;
+    } else if (!pop && val > 1) {
+        return alert("If entering a number > 1, please provide the total population size.");
+    }
+    
+    if(q2 > 1 || q2 < 0) return alert("Frequency must be between 0 and 1.");
+    
+    let q = Math.sqrt(q2);
+    let p = 1 - q;
+    let p2 = p * p;
+    let pq2 = 2 * p * q;
+    
+    document.getElementById('res-q').textContent = q.toFixed(3);
+    document.getElementById('res-p').textContent = p.toFixed(3);
+    document.getElementById('res-q2').textContent = q2.toFixed(3);
+    document.getElementById('res-p2').textContent = p2.toFixed(3);
+    document.getElementById('res-2pq').textContent = pq2.toFixed(3);
+    
+    let resBox = document.getElementById('hw-result');
+    resBox.classList.add('active');
+    
+    let countsBox = document.getElementById('hw-counts');
+    if(pop) {
+        countsBox.style.display = 'block';
+        document.getElementById('res-c-q2').textContent = Math.round(q2 * pop);
+        document.getElementById('res-c-p2').textContent = Math.round(p2 * pop);
+        document.getElementById('res-c-2pq').textContent = Math.round(pq2 * pop);
+    } else {
+        countsBox.style.display = 'none';
+    }
+}
+
+function calcWP() {
+    let c = parseFloat(document.getElementById('wp-c').value);
+    let t = parseFloat(document.getElementById('wp-t').value);
+    let i = parseFloat(document.getElementById('wp-i').value);
+    let p = parseFloat(document.getElementById('wp-p').value);
+    
+    if(isNaN(c) || isNaN(t)) return alert("Please enter valid numbers for concentration and temperature.");
+    
+    let tk = t + 273.15;
+    let r = 0.0831;
+    let solutes = -i * c * r * tk;
+    let total = p + solutes;
+    
+    document.getElementById('res-wp-k').textContent = tk.toFixed(2) + " K";
+    document.getElementById('res-wp-s').textContent = solutes.toFixed(2) + " bars";
+    document.getElementById('res-wp-tot').textContent = total.toFixed(2) + " bars";
+    
+    document.getElementById('wp-result').classList.add('active');
+}
+</script>
+
+</div></div><script src="nav.js"></script></body></html>

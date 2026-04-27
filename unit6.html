@@ -1,0 +1,109 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Unit 6: Gene Expression & Regulation – AP Bio</title><link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({startOnLoad:true,theme:'dark'});</script></head><body>
+<div id="menu-toggle" class="menu-toggle">☰</div><aside id="sidebar" class="sidebar"></aside>
+<div class="main-content"><div class="page active">
+<p><span class="badge pink">Unit 6</span></p>
+<h1 class="page-title">Gene Expression and Regulation</h1>
+<p class="page-subtitle">12–16% of exam. Central Dogma, gene regulation, epigenetics, mutations, and biotechnology.</p>
+
+<h2>🧬 DNA and RNA Structure</h2>
+<div class="concept-box pink"><h4>The Genetic Material</h4>
+<p>Griffith, Avery-MacLeod-McCarty, and Hershey-Chase proved DNA (not protein) is the heritable genetic material. DNA is a double helix with a sugar-phosphate backbone. The two strands are <strong>antiparallel</strong> (one runs 5' to 3', the other 3' to 5'). Base pairing is highly specific: Adenine pairs with Thymine (2 hydrogen bonds), and Guanine pairs with Cytosine (3 hydrogen bonds). RNA is usually single-stranded, uses Uracil instead of Thymine, and has a ribose sugar.</p></div>
+
+<h2>🔄 DNA Replication</h2>
+<p>Replication is <strong>semiconservative</strong>: each original strand acts as a template, resulting in two DNA molecules that each contain one old and one new strand.</p>
+<div class="table-wrapper"><table>
+<thead><tr><th>Enzyme</th><th>Function</th></tr></thead>
+<tbody>
+<tr><td><strong>Helicase</strong></td><td>Unwinds the DNA double helix at the replication fork.</td></tr>
+<tr><td><strong>Topoisomerase</strong></td><td>Relieves the overwinding strain ahead of the replication fork by breaking, swiveling, and rejoining DNA strands.</td></tr>
+<tr><td><strong>Primase</strong></td><td>Synthesizes a short RNA primer to provide a 3'-OH group for DNA polymerase.</td></tr>
+<tr><td><strong>DNA Polymerase III</strong></td><td>Synthesizes new DNA strands continuously on the leading strand and in Okazaki fragments on the lagging strand. <em>Can only add to the 3' end.</em></td></tr>
+<tr><td><strong>Ligase</strong></td><td>Joins the sugar-phosphate backbones of the Okazaki fragments.</td></tr>
+</tbody></table></div>
+<div class="card-grid" style="margin-top: 2rem; margin-bottom: 2rem;">
+    <div class="glass-card" style="text-align: center;">
+        <h4>DNA Replication Mechanism</h4>
+        <img src="images/dna_replication.png" alt="DNA Replication Diagram" style="max-width: 100%; border-radius: var(--radius); margin-top: 1rem;">
+    </div>
+</div>
+
+<h2>📝 Transcription and RNA Processing</h2>
+<p><strong>Transcription</strong> is the synthesis of RNA using information in the DNA.</p>
+<ul>
+<li><strong>Initiation:</strong> RNA polymerase binds to the <strong>promoter</strong> region (TATA box in eukaryotes) with the help of transcription factors.</li>
+<li><strong>Elongation:</strong> RNA polymerase reads the <em>template strand</em> 3' to 5' and synthesizes the mRNA transcript 5' to 3'.</li>
+<li><strong>Termination:</strong> RNA polymerase reaches a terminator sequence and detaches.</li>
+</ul>
+
+<div class="card-grid">
+<div class="card"><div class="card-header"><div class="card-icon purple">✂️</div><h4>RNA Processing (Eukaryotes Only)</h4></div>
+<p>Before leaving the nucleus, the pre-mRNA is heavily modified:</p>
+<ol>
+<li><strong>5' Cap:</strong> A modified guanine is added to the 5' end. Helps ribosomes attach and protects from degradation.</li>
+<li><strong>Poly-A Tail:</strong> 50-250 adenines added to the 3' end. Protects from degradation and aids in export to the cytoplasm.</li>
+<li><strong>Splicing:</strong> Spliceosomes remove non-coding regions (<strong>introns</strong>) and join coding regions (<strong>exons</strong>) together.</li>
+</ol>
+<p><strong>Alternative Splicing:</strong> A single gene can code for multiple different proteins depending on which segments are treated as exons during splicing. This greatly expands the proteome.</p></div>
+</div>
+
+<h2>🏭 Translation</h2>
+<p><strong>Translation</strong> is the synthesis of a polypeptide using the information in the mRNA.</p>
+<div class="diagram-box"><div class="mermaid">
+graph LR
+A["mRNA in Cytoplasm"] --> B["Small Ribosomal Subunit Binds"]
+B -->|"Initiator tRNA (Met) binds AUG"| C["Large Subunit Joins"]
+C -->|"tRNA brings amino acids matching codons"| D["Elongation (A → P → E sites)"]
+D -->|"Stop Codon Reached"| E["Release Factor Binds"]
+E --> F["Polypeptide Released for Folding"]
+</div></div>
+<div class="concept-box green"><h4>Retroviruses</h4>
+<p>Retroviruses (like HIV) violate the Central Dogma (DNA → RNA → Protein). They carry an enzyme called <strong>reverse transcriptase</strong>, which uses the viral RNA genome as a template to synthesize viral DNA. This DNA integrates into the host cell's genome.</p></div>
+
+<h2>🎛️ Regulation of Gene Expression & Cell Specialization</h2>
+<div class="concept-box blue"><h4>Cell Specialization</h4>
+<p>Every somatic cell in an organism contains the EXACT same DNA. A liver cell and a neuron look and function differently because of <strong>differential gene expression</strong>—they turn on different sets of genes. This is controlled by transcription factors and epigenetics.</p></div>
+
+<div class="card-grid">
+<div class="card"><div class="card-header"><div class="card-icon amber">🦠</div><h4>Prokaryotic Operons</h4></div>
+<p>Bacteria group related genes together under one promoter, creating an <strong>operon</strong>.</p>
+<ul>
+<li><strong>Inducible (Lac Operon):</strong> Usually OFF. Repressor is bound. When lactose is present, it binds the repressor, causing it to release the DNA, turning the operon ON to digest the lactose.</li>
+<li><strong>Repressible (Trp Operon):</strong> Usually ON. When tryptophan is abundant, it binds the repressor, activating it to block transcription, saving energy.</li>
+</ul></div>
+<div class="card"><div class="card-header"><div class="card-icon cyan">🧬</div><h4>Eukaryotic Epigenetics</h4></div>
+<p><strong>Epigenetics</strong> involves reversible modifications to DNA or histones that do NOT change the DNA sequence.</p>
+<ul>
+<li><strong>DNA Methylation:</strong> Addition of methyl groups tightly packs DNA. Turns genes <strong>OFF</strong>.</li>
+<li><strong>Histone Acetylation:</strong> Addition of acetyl groups loosens DNA from histones. Turns genes <strong>ON</strong>.</li>
+<li>Environmental factors (diet, stress, toxins) can alter epigenetic tags and be passed to offspring.</li>
+</ul></div>
+<div class="card"><div class="card-header"><div class="card-icon pink">👑</div><h4>Master Regulatory Genes</h4></div>
+<p>During embryonic development, <strong>Homeotic (Hox) genes</strong> act as master regulators. They produce transcription factors that control the expression of entire networks of genes, dictating body plan and the anatomical identity of body segments.</p></div>
+</div>
+
+<h2>🔀 Mutations</h2>
+<p>Mutations are the primary source of genetic variation. Whether a mutation is beneficial, neutral, or harmful depends heavily on the environmental context.</p>
+<div class="table-wrapper"><table>
+<thead><tr><th>Type</th><th>Effect on Protein</th></tr></thead>
+<tbody>
+<tr><td><strong>Silent</strong></td><td>No change in amino acid (due to redundancy in the genetic code).</td></tr>
+<tr><td><strong>Missense</strong></td><td>Changes one amino acid. Effect varies from minor to catastrophic (e.g., Sickle Cell).</td></tr>
+<tr><td><strong>Nonsense</strong></td><td>Creates a premature STOP codon. Results in a truncated, usually nonfunctional protein.</td></tr>
+<tr><td><strong>Frameshift</strong></td><td>Insertion or deletion of bases not in a multiple of 3. Shifts the entire reading frame downstream, ruining the protein.</td></tr>
+</tbody></table></div>
+
+<h2>🧪 Biotechnology</h2>
+<div class="card-grid">
+<div class="card"><div class="card-header"><div class="card-icon blue">🦠</div><h4>Bacterial Transformation</h4></div>
+<p>Bacteria can take up foreign DNA (like a plasmid) from their environment. We use this to make bacteria produce human proteins (like insulin). Plasmids usually include an antibiotic resistance gene so we can select for the successfully transformed bacteria by growing them on antibiotic plates.</p></div>
+<div class="card"><div class="card-header"><div class="card-icon purple">📊</div><h4>Gel Electrophoresis</h4></div>
+<p>Separates DNA fragments based on size and charge. DNA is negatively charged, so it moves toward the positive electrode. Smaller fragments move faster and farther through the agarose gel than larger ones.</p></div>
+<div class="card"><div class="card-header"><div class="card-icon green">🧬</div><h4>PCR & CRISPR</h4></div>
+<p><strong>PCR (Polymerase Chain Reaction):</strong> Amplifies a specific DNA sequence in a machine using heat cycles (Denature, Anneal, Extend) and Taq polymerase.<br>
+<strong>CRISPR-Cas9:</strong> A revolutionary gene-editing tool that uses a guide RNA to direct the Cas9 nuclease to cut a specific sequence of DNA, allowing for precise deletion or insertion of genes.</p></div>
+</div>
+
+</div></div><script src="nav.js"></script></body></html>

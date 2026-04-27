@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Unit 2: Cells – AP Bio</title><link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({startOnLoad:true,theme:'dark'});</script></head><body>
+<div id="menu-toggle" class="menu-toggle">☰</div><aside id="sidebar" class="sidebar"></aside>
+<div class="main-content"><div class="page active">
+<p><span class="badge green">Unit 2</span></p>
+<h1 class="page-title">Cells</h1>
+<p class="page-subtitle">10–13% of exam. Cellular structure, cell size limits, membrane transport, and compartmentalization.</p>
+
+<h2>🏢 Cellular Structure and Functions</h2>
+<div class="concept-box green"><h4>Endosymbiotic Theory</h4>
+<p>Mitochondria and chloroplasts were once free-living prokaryotes engulfed by an ancestral eukaryotic cell. <strong>Evidence:</strong> Both have double membranes, circular DNA (like bacteria), 70S ribosomes, and replicate via binary fission independently of the cell.</p></div>
+
+<div class="table-wrapper"><table>
+<thead><tr><th>Organelle</th><th>Function</th><th>Cell Type</th></tr></thead>
+<tbody>
+<tr><td><strong>Nucleus</strong></td><td>Stores genetic information (DNA), site of transcription. Contains nucleolus (synthesizes rRNA).</td><td>Eukaryotes</td></tr>
+<tr><td><strong>Ribosomes</strong></td><td>Site of translation (protein synthesis). Free ribosomes make cytosolic proteins; bound ribosomes (on rough ER) make secretory proteins.</td><td>ALL Cells</td></tr>
+<tr><td><strong>Rough ER</strong></td><td>Studded with ribosomes. Folds and modifies proteins destined for secretion or the membrane.</td><td>Eukaryotes</td></tr>
+<tr><td><strong>Smooth ER</strong></td><td>Synthesizes lipids, detoxifies drugs/poisons, stores calcium ions.</td><td>Eukaryotes</td></tr>
+<tr><td><strong>Golgi Apparatus</strong></td><td>Modifies, sorts, packages, and routes proteins (cis face receives, trans face ships).</td><td>Eukaryotes</td></tr>
+<tr><td><strong>Lysosomes</strong></td><td>Contains hydrolytic enzymes (acidic pH) for intracellular digestion, autophagy, and apoptosis.</td><td>Animals</td></tr>
+<tr><td><strong>Mitochondria</strong></td><td>Site of aerobic cellular respiration (ATP production). Highly folded inner membrane (cristae).</td><td>Eukaryotes</td></tr>
+<tr><td><strong>Chloroplasts</strong></td><td>Site of photosynthesis. Contains thylakoids stacked into grana.</td><td>Plants/Algae</td></tr>
+<tr><td><strong>Vacuoles</strong></td><td>Storage. Plant cells have a large central vacuole for turgor pressure. Paramecium have contractile vacuoles.</td><td>Eukaryotes</td></tr>
+</tbody></table></div>
+
+<h2>📏 Cell Size</h2>
+<div class="card-grid">
+<div class="card"><div class="card-header"><div class="card-icon amber">📐</div><h4>Surface Area to Volume Ratio (SA:V)</h4></div>
+<p>Cells must exchange materials with their environment. As a cell grows, its volume increases much faster than its surface area. A <strong>high SA:V ratio</strong> is required for efficient exchange of nutrients and waste.</p>
+<ul>
+<li><strong>Small cells</strong> = High SA:V = Efficient diffusion.</li>
+<li><strong>Large cells</strong> = Low SA:V = Inefficient diffusion (cell starves or poisons itself).</li>
+<li><strong>Adaptations to increase SA:</strong> Microvilli in intestines, highly folded mitochondrial cristae, flattened shapes.</li>
+</ul></div>
+<div class="card"><div class="card-header"><div class="card-icon blue">🧮</div><h4>SA:V Calculations</h4></div>
+<p><strong>Cube:</strong> SA = 6s², Vol = s³<br>
+<strong>Sphere:</strong> SA = 4πr², Vol = ⁴/₃πr³<br>
+<em>Example:</em> A cube with side 1 has SA:V of 6:1. A cube with side 3 has SA:V of 2:1. The smaller cube is much more efficient.</p></div>
+</div>
+
+<h2>🚪 Plasma Membrane and Membrane Transport</h2>
+<div class="concept-box blue"><h4>Fluid Mosaic Model</h4>
+<p>The membrane is a fluid, dynamic bilayer of <strong>phospholipids</strong> (hydrophilic heads out, hydrophobic tails in). It contains embedded <strong>proteins</strong> (transport, signaling, structure), <strong>cholesterol</strong> (buffers fluidity at temperature extremes), and <strong>glycoproteins/glycolipids</strong> (cell recognition).</p></div>
+<div class="card-grid" style="margin-bottom: 2rem;">
+    <div class="glass-card" style="text-align: center;">
+        <h4>Cell Membrane Architecture</h4>
+        <img src="images/cell_membrane.png" alt="Cell Membrane Diagram" style="max-width: 100%; border-radius: var(--radius); margin-top: 1rem;">
+    </div>
+</div>
+
+<div class="diagram-box"><div class="mermaid">
+graph TD
+A["Cell Transport"] --> B["Passive (No Energy)"]
+A --> C["Active (Requires ATP)"]
+B --> D["Simple Diffusion<br>(O₂, CO₂, small nonpolar)"]
+B --> E["Facilitated Diffusion<br>(Glucose, Na⁺ via channels/carriers)"]
+B --> F["Osmosis<br>(Water via aquaporins)"]
+C --> G["Pumps<br>(Na⁺/K⁺ Pump: 3 Na⁺ out, 2 K⁺ in)"]
+C --> H["Bulk Transport<br>(Endocytosis & Exocytosis)"]
+</div><span class="caption">Passive moves down the gradient; Active moves against the gradient.</span></div>
+
+<h2>🌊 Cell Regulatory Mechanisms (Osmosis)</h2>
+<div class="table-wrapper"><table>
+<thead><tr><th>Environment</th><th>Solute Concentration</th><th>Water Movement</th><th>Animal Cell Response</th><th>Plant Cell Response</th></tr></thead>
+<tbody>
+<tr><td><strong>Hypotonic</strong></td><td>Lower outside than inside</td><td>Water flows IN</td><td>Lyses (bursts)</td><td><strong>Turgid</strong> (ideal, cell wall protects)</td></tr>
+<tr><td><strong>Isotonic</strong></td><td>Equal inside and outside</td><td>No net movement</td><td><strong>Normal</strong></td><td>Flaccid</td></tr>
+<tr><td><strong>Hypertonic</strong></td><td>Higher outside than inside</td><td>Water flows OUT</td><td>Crenates (shrivels)</td><td>Plasmolyzed (membrane pulls from wall)</td></tr>
+</tbody></table></div>
+
+<div class="card">
+<h4>Water Potential (Ψ)</h4>
+<p>Water always moves from an area of <strong>higher water potential to lower (more negative) water potential</strong>.<br>
+<span class="formula-code">Ψ = Ψp + Ψs</span><br>
+<span class="formula-code">Ψs = -iCRT</span><br>
+Adding solutes lowers the solute potential (makes it more negative), drawing water toward it.</p>
+</div>
+
+<h2>📦 Cellular Compartmentalization</h2>
+<div class="card-grid">
+<div class="card"><div class="card-header"><div class="card-icon purple">🧩</div><h4>Why Compartmentalize?</h4></div>
+<p>Eukaryotic cells use internal membranes to create specialized compartments (organelles). This is highly advantageous:</p>
+<ul>
+<li><strong>Isolates conflicting reactions:</strong> E.g., hydrolytic enzymes in lysosomes would destroy the cell if free in the cytoplasm.</li>
+<li><strong>Optimizes local environments:</strong> Lysosomes maintain a pH of 5 for optimal enzyme function, while the cytosol is pH 7.</li>
+<li><strong>Increases membrane surface area:</strong> The highly folded inner mitochondrial membrane allows room for thousands of Electron Transport Chains, vastly increasing ATP production.</li>
+</ul></div>
+<div class="card"><div class="card-header"><div class="card-icon cyan">🦠</div><h4>Prokaryotes Lack Organelles</h4></div>
+<p>Prokaryotes do not have membrane-bound organelles. However, they still have specialized regions (like the nucleoid region) and use their highly folded plasma membrane to carry out functions like cellular respiration and photosynthesis.</p></div>
+</div>
+
+<h2>🤝 Cellular Interactions with its Environment</h2>
+<p><strong>Cell Wall:</strong> Found in plants (cellulose), fungi (chitin), and bacteria (peptidoglycan). Provides structural boundary and acts as a permeability barrier. Prevents lysis in hypotonic environments.</p>
+<p><strong>Bulk Transport:</strong>
+<ul>
+<li><strong>Endocytosis:</strong> Cell takes in macromolecules by forming new vesicles from the plasma membrane. Types: Phagocytosis (cellular eating), Pinocytosis (cellular drinking), Receptor-Mediated Endocytosis (highly specific).</li>
+<li><strong>Exocytosis:</strong> Internal vesicles fuse with the plasma membrane to secrete large macromolecules out of the cell (e.g., hormones, neurotransmitters).</li>
+</ul>
+</p>
+
+</div></div><script src="nav.js"></script></body></html>

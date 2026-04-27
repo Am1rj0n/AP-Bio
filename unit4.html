@@ -1,0 +1,106 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Unit 4: Cell Communication & Cell Cycle – AP Bio</title><link rel="stylesheet" href="styles.css">
+<script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+<script>mermaid.initialize({startOnLoad:true,theme:'dark'});</script></head><body>
+<div id="menu-toggle" class="menu-toggle">☰</div><aside id="sidebar" class="sidebar"></aside>
+<div class="main-content"><div class="page active">
+<p><span class="badge purple">Unit 4</span></p>
+<h1 class="page-title">Cell Communication & Cell Cycle</h1>
+<p class="page-subtitle">10–15% of exam. Signal transduction, feedback, and the cell cycle regulation.</p>
+
+<h2>📡 Cell Communication</h2>
+<p>Cells communicate with each other through direct contact or from a distance via chemical signaling.</p>
+<div class="card-grid">
+<div class="card"><div class="card-header"><div class="card-icon blue">🤝</div><h4>Direct Contact</h4></div>
+<ul>
+<li><strong>Plasmodesmata:</strong> Channels connecting plant cells, allowing water and solutes to pass freely.</li>
+<li><strong>Gap Junctions:</strong> Animal cell equivalent, allows rapid passage of ions (crucial in heart muscle).</li>
+<li><strong>Cell-Cell Recognition:</strong> Glycoproteins/glycolipids on the membrane surface allow cells to recognize each other (vital in immune response).</li>
+</ul></div>
+<div class="card"><div class="card-header"><div class="card-icon purple">📨</div><h4>Chemical Signaling</h4></div>
+<ul>
+<li><strong>Paracrine Signaling (Local):</strong> Secretory cells release local regulators (e.g., growth factors) to nearby cells.</li>
+<li><strong>Synaptic Signaling:</strong> Neurons release neurotransmitters across a synapse to a target cell.</li>
+<li><strong>Endocrine Signaling (Long Distance):</strong> Specialized cells release hormones into the bloodstream to reach target cells anywhere in the body.</li>
+<li><strong>Quorum Sensing:</strong> Bacteria release signaling molecules to sense population density and coordinate behaviors (like forming a biofilm or glowing).</li>
+</ul></div>
+</div>
+
+<h2>🔗 Signal Transduction Pathways</h2>
+<p>Signal transduction pathways link signal reception to cellular response. They are highly conserved across all domains of life, providing strong evidence for common ancestry.</p>
+
+<div class="diagram-box"><div class="mermaid">
+graph LR
+A["1. Reception"] -->|"Ligand binds<br>receptor"| B["2. Transduction"]
+B -->|"Phosphorylation cascades<br>& Second Messengers"| C["3. Response"]
+C -->|"Gene expression or<br>Enzyme activation"| D["Cell Activity"]
+</div></div>
+
+<h3>Step 1: Reception</h3>
+<p>A signaling molecule (ligand) binds to a highly specific receptor protein, causing a conformational (shape) change in the receptor.</p>
+<div class="table-wrapper"><table>
+<thead><tr><th>Receptor Type</th><th>Location</th><th>Ligand Type</th><th>Mechanism</th></tr></thead>
+<tbody>
+<tr><td><strong>Intracellular Receptors</strong></td><td>Cytoplasm or Nucleus</td><td>Hydrophobic (Steroid hormones, NO gas)</td><td>Ligand crosses membrane, binds receptor, acts directly as a transcription factor to turn genes on/off.</td></tr>
+<tr><td><strong>G Protein-Coupled Receptors (GPCR)</strong></td><td>Plasma Membrane</td><td>Hydrophilic (Epinephrine, Peptides)</td><td>Ligand binds → GPCR changes shape → Activates G-Protein (binds GTP) → G-Protein activates enzyme.</td></tr>
+<tr><td><strong>Receptor Tyrosine Kinases (RTK)</strong></td><td>Plasma Membrane</td><td>Hydrophilic (Growth factors, Insulin)</td><td>Ligands bind → Two receptors dimerize → Autophosphorylate → Activates multiple pathways at once.</td></tr>
+<tr><td><strong>Ligand-Gated Ion Channels</strong></td><td>Plasma Membrane</td><td>Hydrophilic (Neurotransmitters)</td><td>Ligand binds → Channel opens → Specific ions (Na⁺, Ca²⁺) flow through.</td></tr>
+</tbody></table></div>
+
+<h3>Step 2: Transduction</h3>
+<div class="concept-box blue"><h4>Amplification & Cascades</h4>
+<p>Signal transduction often involves a <strong>phosphorylation cascade</strong>. A protein kinase transfers a phosphate group from ATP to a protein, activating it. This protein activates another, and so on. Protein phosphatases remove phosphates, deactivating the proteins. This cascade allows for massive <strong>signal amplification</strong>.</p>
+<p><strong>Second Messengers:</strong> Small, non-protein, water-soluble molecules or ions that rapidly spread through the cell.
+<ul>
+<li><strong>cAMP (Cyclic AMP):</strong> Adenylyl cyclase converts ATP to cAMP. cAMP activates Protein Kinase A.</li>
+<li><strong>Calcium Ions (Ca²⁺):</strong> Stored in the ER. IP3 causes ER to release Ca²⁺, which activates many downstream proteins.</li>
+</ul></p>
+</div>
+
+<h3>Step 3: Response</h3>
+<p>The final step can occur in the cytoplasm (activating an enzyme, rearranging the cytoskeleton) or in the nucleus (acting as a transcription factor to turn specific genes on or off). Morphogens are signaling molecules that determine cell fate during embryonic development based on their concentration gradient.</p>
+
+<h2>🔄 Feedback Mechanisms</h2>
+<div class="compare-grid">
+<div class="compare-col"><h4>Negative Feedback ⟲</h4>
+<p>Maintains homeostasis. The product of a pathway <strong>inhibits</strong> the process, returning the system to a target set point. Example: Blood sugar regulation (Insulin lowers blood sugar, Glucagon raises it). Temperature regulation (sweating cools you down).</p></div>
+<div class="compare-col"><h4>Positive Feedback ⟳</h4>
+<p>Amplifies a response. The product of a pathway <strong>stimulates</strong> the process further, driving the system away from its starting state until an endpoint is reached. Example: Childbirth (Oxytocin causes contractions → pressure causes more Oxytocin release). Fruit ripening (Ethylene gas).</p></div>
+</div>
+
+<h2>⭕ Cell Cycle and Regulation</h2>
+<div class="table-wrapper"><table>
+<thead><tr><th>Phase</th><th>What Happens?</th></tr></thead>
+<tbody>
+<tr><td><strong>G₁ (Gap 1)</strong></td><td>Cell growth, normal function, organelle duplication.</td></tr>
+<tr><td><strong>S (Synthesis)</strong></td><td><strong>DNA Replication.</strong> The genome is copied completely.</td></tr>
+<tr><td><strong>G₂ (Gap 2)</strong></td><td>Preparation for division, checking for errors.</td></tr>
+<tr><td><strong>M (Mitosis)</strong></td><td>Nuclear division (Prophase, Metaphase, Anaphase, Telophase).</td></tr>
+<tr><td><strong>Cytokinesis</strong></td><td>Cytoplasmic division. (Cleavage furrow in animals, cell plate in plants).</td></tr>
+<tr><td><strong>G₀ (Gap 0)</strong></td><td>Non-dividing, resting state. (Neurons and muscle cells stay here permanently).</td></tr>
+</tbody></table></div>
+<div class="card-grid" style="margin-top: 2rem; margin-bottom: 2rem;">
+    <div class="glass-card" style="text-align: center;">
+        <h4>The Cell Cycle</h4>
+        <img src="images/cell_cycle.png" alt="Cell Cycle Diagram" style="max-width: 100%; border-radius: var(--radius); margin-top: 1rem;">
+    </div>
+</div>
+
+<div class="card-grid">
+<div class="card"><div class="card-header"><div class="card-icon amber">🛑</div><h4>Checkpoints and Cyclins</h4></div>
+<p>The cell cycle is highly regulated by internal controls to prevent errors.
+<ul>
+<li><strong>G₁ Checkpoint:</strong> Checks for cell size, nutrients, and DNA damage.</li>
+<li><strong>G₂ Checkpoint:</strong> Checks if DNA was replicated perfectly.</li>
+<li><strong>M Checkpoint:</strong> Checks if all chromosomes are attached to the spindle fibers at the metaphase plate.</li>
+</ul>
+<strong>Cyclins and CDKs (Cyclin-Dependent Kinases):</strong> Cyclins are proteins whose concentration fluctuates cyclically. When cyclin levels rise, they bind to CDKs. The Cyclin-CDK complex phosphorylates target proteins to push the cell into the next phase.</p></div>
+<div class="card"><div class="card-header"><div class="card-icon red">🦀</div><h4>Cancer: Loss of Regulation</h4></div>
+<p>Cancer results from genetic mutations that disrupt the cell cycle control system.
+<ul>
+<li><strong>Oncogenes:</strong> Mutated proto-oncogenes. They act like a stuck gas pedal, causing continuous cell division even without growth factors.</li>
+<li><strong>Tumor Suppressor Genes (e.g., p53):</strong> Normally act as brakes, stopping the cell cycle to repair DNA or trigger <strong>apoptosis</strong> (programmed cell death). When mutated, the brakes fail.</li>
+</ul></p></div>
+</div>
+
+</div></div><script src="nav.js"></script></body></html>

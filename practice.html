@@ -1,0 +1,366 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Ultimate Problem Solving Guide – AP Bio</title><link rel="stylesheet" href="styles.css">
+<style>
+.problem-box { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 2rem; margin: 2rem 0; }
+.problem-box h3 { color: var(--accent); font-size: 1.3rem; margin-top: 0; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+.step-box { background: rgba(59,130,246,0.05); padding: 1rem 1.5rem; border-left: 4px solid var(--blue); margin: 1rem 0; font-family: monospace; font-size: 0.95rem; }
+.frq-scenario { background: rgba(255,255,255,0.03); padding: 1.5rem; border-radius: var(--radius-sm); border: 1px solid var(--border); margin-bottom: 1.5rem; }
+.solution-btn { background: var(--bg); border: 1px solid var(--border); color: var(--text-primary); padding: 0.5rem 1rem; cursor: pointer; border-radius: var(--radius-sm); margin-top: 1rem; transition: all 200ms; }
+.solution-btn:hover { border-color: var(--accent); color: var(--accent); }
+.solution-content { display: none; margin-top: 1rem; padding-top: 1rem; border-top: 1px dashed var(--border); color: var(--green); }
+.solution-content.show { display: block; }
+</style>
+</head><body>
+<div id="menu-toggle" class="menu-toggle">☰</div><aside id="sidebar" class="sidebar"></aside>
+<div class="main-content"><div class="page active">
+<h1 class="page-title">🧠 The Master Class: Problem Solving & Math</h1>
+<p class="page-subtitle">Every single type of math problem and FRQ scenario that can appear on the AP Exam, broken down step-by-step.</p>
+
+<div class="concept-box red"><h4>The Golden Rules of AP Bio Math</h4>
+<ol>
+<li><strong>ALWAYS show your work.</strong> Even if you can do it in your head. Write the formula, plug in the numbers, write the answer.</li>
+<li><strong>ALWAYS include units.</strong> An answer without units (e.g., "bars", "M", "individuals") will earn ZERO points.</li>
+<li><strong>Grid-In Questions:</strong> Pay attention to rounding instructions (e.g., "Round to the nearest hundredth").</li>
+</ol></div>
+
+<div class="problem-box">
+<h3>Type 1: Hardy-Weinberg Population Genetics</h3>
+<p><strong>When to use it:</strong> When asked about allele frequencies, genotype frequencies, or evaluating if a population is evolving.</p>
+<div class="frq-scenario">
+<strong>Problem:</strong> In a population of 1,000 pigs, 160 are black (recessive phenotype, bb) and 840 are white (dominant phenotype, BB or Bb). Assuming the population is in Hardy-Weinberg equilibrium:<br>
+A) Calculate the frequency of the recessive allele.<br>
+B) Calculate the frequency of the dominant allele.<br>
+C) Calculate the number of heterozygous pigs in the population.
+</div>
+<div class="step-box">
+<strong>Step-by-Step Solution:</strong><br>
+1. Always start with what you can see: the recessive phenotype. The frequency of the recessive phenotype = q².<br>
+2. q² = 160 / 1000 = 0.16<br>
+3. Take the square root to find q (recessive allele frequency).<br>
+&nbsp;&nbsp;&nbsp;q = √0.16 = <strong>0.40</strong> (Answer to A)<br>
+4. Use p + q = 1 to find p.<br>
+&nbsp;&nbsp;&nbsp;p = 1 - 0.40 = <strong>0.60</strong> (Answer to B)<br>
+5. Heterozygous frequency = 2pq.<br>
+&nbsp;&nbsp;&nbsp;2pq = 2(0.60)(0.40) = 0.48<br>
+6. Multiply frequency by total population to find the number of individuals.<br>
+&nbsp;&nbsp;&nbsp;0.48 × 1000 = <strong>480 heterozygous pigs</strong> (Answer to C)
+</div>
+</div>
+
+<div class="problem-box">
+<h3>Type 2: Water Potential (Osmosis)</h3>
+<p><strong>When to use it:</strong> When predicting which way water will flow across a membrane (from High Ψ to Low Ψ).</p>
+<div class="frq-scenario">
+<strong>Problem:</strong> A plant cell with a pressure potential (Ψp) of 3.0 bars and a solute potential (Ψs) of -7.0 bars is placed in a beaker containing a 0.2M sucrose solution at 22°C in an open container.<br>
+A) Calculate the water potential of the solution in the beaker.<br>
+B) Predict the direction of net water movement. Justify your answer.
+</div>
+<div class="step-box">
+<strong>Step-by-Step Solution:</strong><br>
+1. Identify constants for the solution: i = 1 (sucrose doesn't ionize), C = 0.2, R = 0.0831, T = 22 + 273 = 295 K.<br>
+2. Calculate solution Ψs: <br>
+&nbsp;&nbsp;&nbsp;Ψs = -iCRT = -(1)(0.2)(0.0831)(295) = -4.90 bars.<br>
+3. Calculate solution total Ψ. Open beaker means Ψp = 0.<br>
+&nbsp;&nbsp;&nbsp;Solution Ψ = 0 + (-4.90) = <strong>-4.90 bars</strong> (Answer to A)<br>
+4. Calculate cell total Ψ.<br>
+&nbsp;&nbsp;&nbsp;Cell Ψ = Ψp + Ψs = 3.0 + (-7.0) = -4.0 bars.<br>
+5. Compare: Cell is -4.0, Solution is -4.90. Water moves from high to low. -4.0 is HIGHER (less negative) than -4.90.<br>
+&nbsp;&nbsp;&nbsp;<strong>Answer B:</strong> Water will move OUT of the cell and into the solution because the cell has a higher water potential (-4.0 bars) than the surrounding solution (-4.90 bars).
+</div>
+</div>
+
+<div class="problem-box">
+<h3>Type 3: Chi-Square Goodness of Fit Test</h3>
+<p><strong>When to use it:</strong> When comparing observed data (what you counted) to expected data (what a theory, like Mendelian genetics, predicts) to see if the difference is due to chance.</p>
+<div class="frq-scenario">
+<strong>Problem:</strong> You cross two heterozygous tall pea plants (Tt x Tt). You observe 75 tall offspring and 25 short offspring. The critical value for p=0.05 at 1 degree of freedom is 3.84.<br>
+A) Calculate the Chi-Square value.<br>
+B) Evaluate the null hypothesis.
+</div>
+<div class="step-box">
+<strong>Step-by-Step Solution:</strong><br>
+1. State expected ratio based on Mendelian genetics for a monohybrid cross: 3:1.<br>
+2. Calculate expected values based on total offspring (100).<br>
+&nbsp;&nbsp;&nbsp;Expected Tall = 3/4 of 100 = 75.<br>
+&nbsp;&nbsp;&nbsp;Expected Short = 1/4 of 100 = 25.<br>
+3. Setup Chi-Square formula: χ² = Σ (o - e)² / e<br>
+&nbsp;&nbsp;&nbsp;Tall: (75 - 75)² / 75 = 0 / 75 = 0<br>
+&nbsp;&nbsp;&nbsp;Short: (25 - 25)² / 25 = 0 / 25 = 0<br>
+4. Sum the values: 0 + 0 = <strong>0</strong> (Answer to A)<br>
+5. Compare to critical value. 0 is less than 3.84.<br>
+&nbsp;&nbsp;&nbsp;<strong>Answer B:</strong> Because the calculated chi-square value (0) is less than the critical value (3.84), we FAIL TO REJECT the null hypothesis. The difference between observed and expected is due to chance (in this case, there was no difference).
+</div>
+</div>
+
+<div class="problem-box">
+<h3>Type 4: Surface Area to Volume Ratio</h3>
+<p><strong>When to use it:</strong> When evaluating cell efficiency or thermoregulation strategies.</p>
+<div class="frq-scenario">
+<strong>Problem:</strong> Cell A is a cube with side length 2 µm. Cell B is a cube with side length 4 µm. Which cell is more efficient at diffusing waste out of its center? Justify with calculations.
+</div>
+<div class="step-box">
+<strong>Step-by-Step Solution:</strong><br>
+1. Calculate for Cell A (s=2):<br>
+&nbsp;&nbsp;&nbsp;SA = 6s² = 6(2²) = 24<br>
+&nbsp;&nbsp;&nbsp;V = s³ = 2³ = 8<br>
+&nbsp;&nbsp;&nbsp;SA:V Ratio = 24/8 = <strong>3:1</strong><br>
+2. Calculate for Cell B (s=4):<br>
+&nbsp;&nbsp;&nbsp;SA = 6(4²) = 96<br>
+&nbsp;&nbsp;&nbsp;V = 4³ = 64<br>
+&nbsp;&nbsp;&nbsp;SA:V Ratio = 96/64 = <strong>1.5:1</strong><br>
+3. <strong>Answer:</strong> Cell A is more efficient because it has a higher surface area to volume ratio (3:1 compared to 1.5:1), meaning it has relatively more membrane area to support the diffusion needs of its internal volume.
+</div>
+</div>
+
+<div class="problem-box">
+<h3>Type 5: Recombination Frequency & Linkage Mapping</h3>
+<p><strong>When to use it:</strong> When determining if genes are linked (on the same chromosome) and how far apart they are.</p>
+<div class="frq-scenario">
+<strong>Problem:</strong> A wild-type fruit fly (heterozygous for gray body and normal wings) is test-crossed with a black, vestigial-winged fly. The offspring are: 965 wild-type, 944 black-vestigial, 206 gray-vestigial, and 185 black-normal.<br>
+A) Are these genes linked? Justify.<br>
+B) Calculate the map distance between the body color and wing shape genes.
+</div>
+<div class="step-box">
+<strong>Step-by-Step Solution:</strong><br>
+1. Identify parental vs recombinant phenotypes. The two largest numbers (965, 944) are the parental types. The two smallest (206, 185) are the recombinant types (caused by crossing over).<br>
+2. If genes were unlinked (on different chromosomes), the ratio would be 1:1:1:1. Because it is heavily skewed toward parental types, <strong>the genes are linked</strong> on the same chromosome. (Answer to A)<br>
+3. Formula for Recombination Frequency = (Number of Recombinants / Total Offspring) × 100<br>
+&nbsp;&nbsp;&nbsp;Total = 965 + 944 + 206 + 185 = 2300<br>
+&nbsp;&nbsp;&nbsp;Recombinants = 206 + 185 = 391<br>
+4. Calculate: (391 / 2300) × 100 = 17%<br>
+5. 1% recombination frequency = 1 map unit (centiMorgan).<br>
+&nbsp;&nbsp;&nbsp;<strong>Answer B:</strong> 17 map units apart.
+</div>
+</div>
+
+<div class="problem-box">
+<h3>Type 6: Primary Productivity</h3>
+<p><strong>When to use it:</strong> Ecology questions dealing with energy flow.</p>
+<div class="frq-scenario">
+<strong>Problem:</strong> A forest ecosystem has a Gross Primary Productivity (GPP) of 20,000 J/m²/year. The plants use 8,000 J/m²/year for cellular respiration. Calculate the Net Primary Productivity (NPP) and determine how much energy is available to secondary consumers.
+</div>
+<div class="step-box">
+<strong>Step-by-Step Solution:</strong><br>
+1. Use the formula: NPP = GPP - R<br>
+&nbsp;&nbsp;&nbsp;NPP = 20,000 - 8,000 = <strong>12,000 J/m²/year</strong>. (This is energy available to primary consumers / herbivores).<br>
+2. Apply the 10% rule to find energy for secondary consumers (carnivores that eat herbivores).<br>
+&nbsp;&nbsp;&nbsp;Energy for primary consumers = 12,000 J.<br>
+&nbsp;&nbsp;&nbsp;Energy for secondary consumers = 10% of 12,000 = <strong>1,200 J/m²/year</strong>.
+</div>
+</div>
+
+<div class="problem-box">
+<h3>Type 7: Population Growth (Logistic vs Exponential)</h3>
+<p><strong>When to use it:</strong> Calculating how fast a population is growing.</p>
+<div class="frq-scenario">
+<strong>Problem:</strong> A population of 500 rabbits has a maximum per capita growth rate (rmax) of 0.4. The environment has a carrying capacity (K) of 1000.<br>
+A) Calculate the population growth rate (dN/dt) for this generation.<br>
+B) At what population size will the growth rate be the highest?
+</div>
+<div class="step-box">
+<strong>Step-by-Step Solution:</strong><br>
+1. Identify the formula. Because a carrying capacity is given, use the Logistic Growth formula: dN/dt = rmax(N)((K-N)/K)<br>
+2. Plug in the values: N=500, rmax=0.4, K=1000.<br>
+&nbsp;&nbsp;&nbsp;dN/dt = 0.4 × 500 × ((1000 - 500) / 1000)<br>
+&nbsp;&nbsp;&nbsp;dN/dt = 200 × (500 / 1000)<br>
+&nbsp;&nbsp;&nbsp;dN/dt = 200 × 0.5 = <strong>100 rabbits/generation</strong> (Answer to A)<br>
+3. Maximum growth rate in logistic growth ALWAYS occurs at half the carrying capacity (K/2).<br>
+&nbsp;&nbsp;&nbsp;K/2 = 1000 / 2 = <strong>500 individuals</strong> (Answer to B). The population is currently growing at its absolute maximum rate.
+</div>
+</div>
+
+<div class="problem-box">
+<h3>Type 8: Gibbs Free Energy</h3>
+<p><strong>When to use it:</strong> Determining if a reaction is spontaneous (exergonic) or requires energy (endergonic).</p>
+<div class="frq-scenario">
+<strong>Problem:</strong> A chemical reaction has a change in enthalpy (ΔH) of -500 kJ/mol, a temperature of 300K, and a change in entropy (ΔS) of 2 kJ/K·mol.<br>
+A) Calculate the change in free energy (ΔG).<br>
+B) Is this reaction exergonic or endergonic? Is it spontaneous?
+</div>
+<div class="step-box">
+<strong>Step-by-Step Solution:</strong><br>
+1. Use the formula: ΔG = ΔH - TΔS<br>
+2. Plug in values. Ensure units match (they do, both in kJ).<br>
+&nbsp;&nbsp;&nbsp;ΔG = -500 - (300 × 2)<br>
+&nbsp;&nbsp;&nbsp;ΔG = -500 - 600<br>
+&nbsp;&nbsp;&nbsp;ΔG = <strong>-1100 kJ/mol</strong> (Answer to A)<br>
+3. Interpret the sign of ΔG. Since ΔG is negative (< 0), energy is released.<br>
+&nbsp;&nbsp;&nbsp;<strong>Answer B:</strong> The reaction is exergonic and spontaneous.
+</div>
+</div>
+
+<h2 style="margin-top:4rem; border-bottom: 2px solid var(--border); padding-bottom:0.5rem; color:var(--text-primary);">📝 Official-Style Multiple Choice Practice</h2>
+<p class="page-subtitle">These are representative of the discrete multiple-choice questions you will see in Section I of the exam.</p>
+
+<div class="problem-box">
+<h3>Chemistry of Life</h3>
+<div class="frq-scenario">
+<strong>1. The strongest complementary base pair found in DNA is between:</strong><br>
+A. adenine and guanine.<br>
+B. cytosine and thymine.<br>
+C. adenine and thymine.<br>
+D. cytosine and guanine.
+</div>
+<button class="solution-btn" onclick="this.nextElementSibling.classList.toggle('show')">Show Answer & Explanation</button>
+<div class="solution-content">
+<strong>Correct Answer: D</strong><br>
+Three hydrogen bonds form between cytosine and guanine, making this a stronger complementary base pair than the adenine/thymine base pair (which only has two hydrogen bonds).
+</div>
+
+<div class="frq-scenario" style="margin-top:1.5rem;">
+<strong>2. Water travels up a stem through a process called:</strong><br>
+A. cohesion-adhesion.<br>
+B. cohesion-tension.<br>
+C. adhesion-tension.<br>
+D. hydrogen bonding.
+</div>
+<button class="solution-btn" onclick="this.nextElementSibling.classList.toggle('show')">Show Answer & Explanation</button>
+<div class="solution-content">
+<strong>Correct Answer: B</strong><br>
+As water evaporates from a leaf, a column of water molecules is pulled upward through cohesion-tension. The water molecules are bound together through hydrogen bonding, and evaporation at the leaf pulls the chain of molecules upward due to surface tension.
+</div>
+</div>
+
+<div class="problem-box">
+<h3>Cell Structure and Function</h3>
+<div class="frq-scenario">
+<strong>3. A cell that produces and secretes a large number of proteins would probably have:</strong><br>
+A. extensive rough ER.<br>
+B. limited rough ER.<br>
+C. few mitochondria.<br>
+D. a cell wall.
+</div>
+<button class="solution-btn" onclick="this.nextElementSibling.classList.toggle('show')">Show Answer & Explanation</button>
+<div class="solution-content">
+<strong>Correct Answer: A</strong><br>
+The rough ER is responsible for producing proteins (via bound ribosomes) and transporting them within and outside the cell. A highly secretory cell needs massive amounts of rough ER.
+</div>
+
+<div class="frq-scenario" style="margin-top:1.5rem;">
+<strong>4. What feature of a plant cell prevents it from bursting when in a highly aqueous (hypotonic) solution?</strong><br>
+A. a large central vacuole<br>
+B. a guard cell<br>
+C. a cell wall<br>
+D. chloroplasts
+</div>
+<button class="solution-btn" onclick="this.nextElementSibling.classList.toggle('show')">Show Answer & Explanation</button>
+<div class="solution-content">
+<strong>Correct Answer: C</strong><br>
+The rigid cell wall prevents lysis of the cell. The central vacuole expands, creating turgor pressure, but the cell membrane expands only as much as the cell wall will allow.
+</div>
+</div>
+
+<div class="problem-box">
+<h3>Cellular Energetics</h3>
+<div class="frq-scenario">
+<strong>5. Enzymes lower the _______________ of a reaction.</strong><br>
+A. temperature<br>
+B. activation energy<br>
+C. free energy<br>
+D. speed
+</div>
+<button class="solution-btn" onclick="this.nextElementSibling.classList.toggle('show')">Show Answer & Explanation</button>
+<div class="solution-content">
+<strong>Correct Answer: B</strong><br>
+Enzymes lower the activation energy, or the initial energy hurdle needed for a reaction to proceed. They do NOT alter the free energy (ΔG) of the reaction.
+</div>
+</div>
+
+<div class="problem-box">
+<h3>Cell Communication & Heredity</h3>
+<div class="frq-scenario">
+<strong>6. Cell cycles can vary greatly between different cells. Which of the following phases contributes most to these differences?</strong><br>
+A. G1<br>
+B. G2<br>
+C. G3<br>
+D. M
+</div>
+<button class="solution-btn" onclick="this.nextElementSibling.classList.toggle('show')">Show Answer & Explanation</button>
+<div class="solution-content">
+<strong>Correct Answer: A</strong><br>
+Differences in the cell cycle are due mostly to variations in the length of the G1 phase. In rapidly dividing cells, G1 is virtually nonexistent. In cells that do not divide, they enter a modified G1 called G0 indefinitely.
+</div>
+
+<div class="frq-scenario" style="margin-top:1.5rem;">
+<strong>7. In an experiment, a researcher crossed a parent with a recessive phenotype with a parent with a dominant phenotype in order to determine the genotype of the dominant parent. What is this technique called?</strong><br>
+A. Mendelian cross<br>
+B. F1 cross<br>
+C. F2 cross<br>
+D. test cross
+</div>
+<button class="solution-btn" onclick="this.nextElementSibling.classList.toggle('show')">Show Answer & Explanation</button>
+<div class="solution-content">
+<strong>Correct Answer: D</strong><br>
+A test cross is used to determine an unknown dominant genotype (AA or Aa) by crossing it with a known homozygous recessive (aa). If any offspring show the recessive trait, the unknown parent MUST be heterozygous.
+<div class="problem-box">
+<h3>Gene Expression and Regulation</h3>
+<div class="frq-scenario">
+<strong>8. What has provided the primary variation necessary for natural selection to occur?</strong><br>
+A. sexual reproduction<br>
+B. punctuated equilibrium<br>
+C. mutation<br>
+D. independent assortment
+</div>
+<button class="solution-btn" onclick="this.nextElementSibling.classList.toggle('show')">Show Answer & Explanation</button>
+<div class="solution-content">
+<strong>Correct Answer: C</strong><br>
+Mutation produced and continues to produce primary variety in a gene pool by generating new alleles. While sexual reproduction shuffles existing alleles, mutation is the original source.
+</div>
+
+<div class="frq-scenario" style="margin-top:1.5rem;">
+<strong>9. Viruses that have RNA as their genetic material are known as:</strong><br>
+A. lysogenic viruses.<br>
+B. lytic viruses.<br>
+C. retroviruses.<br>
+D. adenoviruses.
+</div>
+<button class="solution-btn" onclick="this.nextElementSibling.classList.toggle('show')">Show Answer & Explanation</button>
+<div class="solution-content">
+<strong>Correct Answer: C</strong><br>
+Retroviruses have RNA as their genetic material. They use the enzyme reverse transcriptase to convert their RNA into DNA upon infecting a host cell.
+</div>
+</div>
+
+<div class="problem-box">
+<h3>Natural Selection & Ecology</h3>
+<div class="frq-scenario">
+<strong>10. The Oparin-Haldane Hypothesis theorizes that the early Earth had a reducing atmosphere because there was very little:</strong><br>
+A. ammonia.<br>
+B. oxygen.<br>
+C. hydrogen.<br>
+D. methane.
+</div>
+<button class="solution-btn" onclick="this.nextElementSibling.classList.toggle('show')">Show Answer & Explanation</button>
+<div class="solution-content">
+<strong>Correct Answer: B</strong><br>
+An atmosphere without oxygen would undergo reduction rather than oxidation. This absence of oxygen permitted developing organic compounds from being rapidly oxidized, allowing early life building blocks to form.
+</div>
+
+<div class="frq-scenario" style="margin-top:1.5rem;">
+<strong>11. Which of the following describes many diverse species arising from a single species whose members spread into new geographic areas in search of new resources?</strong><br>
+A. sympatric speciation<br>
+B. allopatric speciation<br>
+C. adaptive radiation<br>
+D. punctuated equilibrium
+</div>
+<button class="solution-btn" onclick="this.nextElementSibling.classList.toggle('show')">Show Answer & Explanation</button>
+<div class="solution-content">
+<strong>Correct Answer: C</strong><br>
+Adaptive radiation occurs when a pioneer species branches out, inhabiting new niches. The new stresses and competition fuel adaptation and speciation into many diverse species.
+</div>
+
+<div class="frq-scenario" style="margin-top:1.5rem;">
+<strong>12. Which of the following is an example of a density-dependent factor that affects a community?</strong><br>
+A. temperature<br>
+B. fire<br>
+C. scarcity of food<br>
+D. pollution
+</div>
+<button class="solution-btn" onclick="this.nextElementSibling.classList.toggle('show')">Show Answer & Explanation</button>
+<div class="solution-content">
+<strong>Correct Answer: C</strong><br>
+Scarcity of food is density-dependent; the more individuals there are, the greater the competition. Factors like temperature, fires, and pollution affect a community regardless of its density.
+</div>
+</div>
+
+</div></div><script src="nav.js"></script></body></html>

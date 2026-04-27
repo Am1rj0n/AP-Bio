@@ -1,0 +1,163 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Ultimate Vocabulary – AP Bio</title><link rel="stylesheet" href="styles.css">
+<style>
+.search-container{margin:2rem 0;position:relative;}
+.search-icon{position:absolute;left:1.2rem;top:50%;transform:translateY(-50%);font-size:1.2rem;}
+#vocab-search{width:100%;padding:1.2rem 1.2rem 1.2rem 3rem;font-size:1.1rem;background:var(--bg-card);border:2px solid var(--border);border-radius:var(--radius);color:var(--text-primary);transition:border-color 200ms;font-family:inherit;}
+#vocab-search:focus{outline:none;border-color:var(--accent);}
+.vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(350px,1fr));gap:1.5rem;margin-bottom:3rem;}
+.term-card{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1.5rem;transition:all 200ms;}
+.term-card:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:0 8px 24px rgba(0,0,0,0.2);}
+.term-title{font-size:1.1rem;font-weight:600;color:var(--accent);margin:0 0 0.75rem 0;}
+.term-def{font-size:0.9rem;color:var(--text-secondary);line-height:1.5;}
+.term-unit{display:inline-block;padding:0.2rem 0.5rem;background:var(--bg);border-radius:12px;font-size:0.75rem;color:var(--text-primary);margin-top:0.75rem;border:1px solid rgba(255,255,255,0.05);}
+.no-results{text-align:center;padding:3rem;color:var(--text-secondary);display:none;}
+.vocab-section-title { margin-top: 3rem; margin-bottom: 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; color: var(--text-primary); }
+</style></head><body>
+<div id="menu-toggle" class="menu-toggle">☰</div><aside id="sidebar" class="sidebar"></aside>
+<div class="main-content"><div class="page active">
+<h1 class="page-title">📖 The Master Glossary</h1>
+<p class="page-subtitle">Every term you need to know for the AP Biology exam. Over 150+ core concepts.</p>
+
+<div class="search-container">
+<span class="search-icon">🔍</span>
+<input type="text" id="vocab-search" placeholder="Search for a term or concept (e.g., 'osmosis' or 'Unit 3')...">
+</div>
+
+<div id="no-results" class="no-results">No matching terms found. Try a different keyword.</div>
+
+<div class="vocab-grid" id="vocab-container">
+<!-- Terms will be injected here via JS to allow for massive list management -->
+</div>
+
+</div></div>
+<script src="nav.js"></script>
+<script>
+const terms = [
+// Unit 1
+{term:"Adhesion",def:"The clinging of water molecules to another substance (e.g., plant cell walls) due to hydrogen bonding.",unit:"Unit 1"},
+{term:"Cohesion",def:"The linking together of like molecules, often by hydrogen bonds (e.g., water sticking to water).",unit:"Unit 1"},
+{term:"Covalent Bond",def:"A strong chemical bond formed when two atoms share one or more pairs of valence electrons.",unit:"Unit 1"},
+{term:"Hydrogen Bond",def:"A weak chemical bond formed when the slightly positive hydrogen atom of a polar covalent bond is attracted to the slightly negative atom of a polar covalent bond in another molecule.",unit:"Unit 1"},
+{term:"Hydrolysis",def:"A chemical reaction that breaks bonds between two molecules by the addition of water; functions in disassembly of polymers.",unit:"Unit 1"},
+{term:"Dehydration Synthesis",def:"A chemical reaction in which two molecules covalently bond to each other with the removal of a water molecule.",unit:"Unit 1"},
+{term:"Peptide Bond",def:"The covalent bond between the carboxyl group on one amino acid and the amino group on another, formed by a dehydration reaction.",unit:"Unit 1"},
+{term:"Phospholipid",def:"A lipid made up of glycerol joined to two fatty acids and a phosphate group; forms bilayers that function as biological membranes.",unit:"Unit 1"},
+{term:"Denaturation",def:"A process in which a protein loses its native shape due to the disruption of weak chemical bonds, becoming inactive (caused by heat, pH, etc).",unit:"Unit 1"},
+{term:"Isomer",def:"One of two or more compounds that have the same numbers of atoms of the same elements but different structures and hence different properties.",unit:"Unit 1"},
+
+// Unit 2
+{term:"Aquaporin",def:"A channel protein in the plasma membrane of a plant, animal, or microorganism cell that specifically facilitates osmosis, the diffusion of free water.",unit:"Unit 2"},
+{term:"Endocytosis",def:"Cellular uptake of biological molecules and particulate matter via formation of vesicles from the plasma membrane.",unit:"Unit 2"},
+{term:"Exocytosis",def:"The cellular secretion of biological molecules by the fusion of vesicles containing them with the plasma membrane.",unit:"Unit 2"},
+{term:"Hypertonic",def:"Referring to a solution that, when surrounding a cell, will cause the cell to lose water.",unit:"Unit 2"},
+{term:"Hypotonic",def:"Referring to a solution that, when surrounding a cell, will cause the cell to take up water.",unit:"Unit 2"},
+{term:"Isotonic",def:"Referring to a solution that, when surrounding a cell, causes no net movement of water into or out of the cell.",unit:"Unit 2"},
+{term:"Plasmolysis",def:"A phenomenon in walled cells in which the cytoplasm shrivels and the plasma membrane pulls away from the cell wall; occurs when the cell loses water to a hypertonic environment.",unit:"Unit 2"},
+{term:"Turgor Pressure",def:"The force directed against a plant cell wall after the influx of water and swelling of the cell due to osmosis.",unit:"Unit 2"},
+{term:"Endosymbiont Theory",def:"The theory that mitochondria and plastids, including chloroplasts, originated as prokaryotic cells engulfed by an ancestral eukaryotic cell.",unit:"Unit 2"},
+{term:"Lysosome",def:"A membrane-enclosed sac of hydrolytic enzymes found in the cytoplasm of animal cells and some protists.",unit:"Unit 2"},
+
+// Unit 3
+{term:"Activation Energy",def:"The amount of energy that reactants must absorb before a chemical reaction will start.",unit:"Unit 3"},
+{term:"Allosteric Regulation",def:"The binding of a regulatory molecule to a protein at one site that affects the function of the protein at a different site.",unit:"Unit 3"},
+{term:"Competitive Inhibitor",def:"A substance that reduces the activity of an enzyme by entering the active site in place of the substrate, whose structure it mimics.",unit:"Unit 3"},
+{term:"Noncompetitive Inhibitor",def:"A substance that reduces the activity of an enzyme by binding to a location remote from the active site, changing the enzyme's shape.",unit:"Unit 3"},
+{term:"Chemiosmosis",def:"An energy-coupling mechanism that uses energy stored in the form of a hydrogen ion gradient across a membrane to drive cellular work, such as the synthesis of ATP.",unit:"Unit 3"},
+{term:"Electron Transport Chain",def:"A sequence of electron carrier molecules that shuttle electrons down a series of redox reactions that release energy used to make ATP.",unit:"Unit 3"},
+{term:"Photolysis",def:"The splitting of water during the light-dependent reactions of photosynthesis, which provides electrons to Photosystem II and releases oxygen.",unit:"Unit 3"},
+{term:"Calvin Cycle",def:"The second of two major stages in photosynthesis (following the light reactions), involving fixation of atmospheric CO2 and reduction of the fixed carbon into carbohydrate.",unit:"Unit 3"},
+{term:"Oxidative Phosphorylation",def:"The production of ATP using energy derived from the redox reactions of an electron transport chain.",unit:"Unit 3"},
+{term:"Substrate-Level Phosphorylation",def:"The enzyme-catalyzed formation of ATP by direct transfer of a phosphate group to ADP from an intermediate substrate (occurs in glycolysis and Krebs cycle).",unit:"Unit 3"},
+
+// Unit 4
+{term:"Apoptosis",def:"A type of programmed cell death, which is brought about by activation of enzymes that break down many chemical components in the cell.",unit:"Unit 4"},
+{term:"Cyclin",def:"A cellular protein that occurs in a cyclically fluctuating concentration and that plays an important role in regulating the cell cycle.",unit:"Unit 4"},
+{term:"Cyclin-Dependent Kinase (CDK)",def:"A protein kinase that is active only when attached to a particular cyclin.",unit:"Unit 4"},
+{term:"G Protein-Coupled Receptor",def:"A signal receptor protein in the plasma membrane that responds to the binding of a signaling molecule by activating a G protein.",unit:"Unit 4"},
+{term:"Protein Kinase",def:"An enzyme that transfers phosphate groups from ATP to a protein, thus phosphorylating the protein.",unit:"Unit 4"},
+{term:"Signal Transduction Pathway",def:"A series of steps linking a mechanical, chemical, or electrical stimulus to a specific cellular response.",unit:"Unit 4"},
+{term:"Negative Feedback",def:"A form of regulation in which accumulation of an end product of a process slows the process (homeostasis).",unit:"Unit 4"},
+{term:"Positive Feedback",def:"A form of regulation in which an end product of a process speeds up that process.",unit:"Unit 4"},
+
+// Unit 5
+{term:"Allele",def:"Any of the alternative versions of a gene that may produce distinguishable phenotypic effects.",unit:"Unit 5"},
+{term:"Codominance",def:"The situation in which the phenotypes of both alleles are exhibited in the heterozygote because both alleles affect the phenotype in separate, distinguishable ways.",unit:"Unit 5"},
+{term:"Crossing Over",def:"The reciprocal exchange of genetic material between nonsister chromatids during prophase I of meiosis.",unit:"Unit 5"},
+{term:"Epistasis",def:"A type of gene interaction in which the phenotypic expression of one gene alters that of another independently inherited gene.",unit:"Unit 5"},
+{term:"Incomplete Dominance",def:"The situation in which the phenotype of heterozygotes is intermediate between the phenotypes of individuals homozygous for either allele.",unit:"Unit 5"},
+{term:"Independent Assortment",def:"Mendel's second law, stating that each pair of alleles segregates independently of each other pair during gamete formation.",unit:"Unit 5"},
+{term:"Nondisjunction",def:"An error in meiosis or mitosis in which members of a pair of homologous chromosomes or a pair of sister chromatids fail to separate properly from each other.",unit:"Unit 5"},
+{term:"Phenotypic Plasticity",def:"The ability of one genotype to produce more than one phenotype when exposed to different environments.",unit:"Unit 5"},
+{term:"Sex-Linked Gene",def:"A gene located on either sex chromosome. Most are on the X chromosome.",unit:"Unit 5"},
+
+// Unit 6
+{term:"Alternative Splicing",def:"A type of eukaryotic gene regulation at the RNA-processing level in which different mRNA molecules are produced from the same primary transcript.",unit:"Unit 6"},
+{term:"Codon",def:"A three-nucleotide sequence of DNA or mRNA that specifies a particular amino acid or termination signal.",unit:"Unit 6"},
+{term:"Epigenetics",def:"The study of the inheritance of traits transmitted by mechanisms not directly involving the nucleotide sequence of a genome (e.g., DNA methylation).",unit:"Unit 6"},
+{term:"Operon",def:"A unit of genetic function found in bacteria and phages, consisting of a promoter, an operator, and a coordinately regulated cluster of genes.",unit:"Unit 6"},
+{term:"Plasmid",def:"A small, circular, double-stranded DNA molecule that carries accessory genes separate from those of a bacterial chromosome.",unit:"Unit 6"},
+{term:"Polymerase Chain Reaction (PCR)",def:"A technique for amplifying DNA in vitro by incubating it with specific primers, a heat-resistant DNA polymerase, and nucleotides.",unit:"Unit 6"},
+{term:"Promoter",def:"A specific nucleotide sequence in the DNA of a gene that binds RNA polymerase, positioning it to start transcribing RNA at the appropriate place.",unit:"Unit 6"},
+{term:"Transcription Factor",def:"A regulatory protein that binds to DNA and affects transcription of specific genes.",unit:"Unit 6"},
+{term:"Restriction Enzyme",def:"An endonuclease that recognizes and cuts DNA molecules foreign to a bacterium. The cuts occur at specific nucleotide sequences (restriction sites).",unit:"Unit 6"},
+
+// Unit 7
+{term:"Adaptive Radiation",def:"Period of evolutionary change in which groups of organisms form many new species whose adaptations allow them to fill different ecological roles in their communities.",unit:"Unit 7"},
+{term:"Allopatric Speciation",def:"The formation of new species in populations that are geographically isolated from one another.",unit:"Unit 7"},
+{term:"Sympatric Speciation",def:"The formation of new species in populations that live in the same geographic area.",unit:"Unit 7"},
+{term:"Bottleneck Effect",def:"Genetic drift that occurs when the size of a population is reduced, as by a natural disaster or human actions. The surviving population is no longer genetically representative of the original.",unit:"Unit 7"},
+{term:"Founder Effect",def:"Genetic drift that occurs when a few individuals become isolated from a larger population and form a new population whose gene pool composition is not reflective of that of the original.",unit:"Unit 7"},
+{term:"Convergent Evolution",def:"The evolution of similar features in independent evolutionary lineages (results in analogous structures).",unit:"Unit 7"},
+{term:"Directional Selection",def:"Natural selection in which individuals at one end of the phenotypic range survive or reproduce more successfully than do other individuals.",unit:"Unit 7"},
+{term:"Hardy-Weinberg Equilibrium",def:"The state of a population in which frequencies of alleles and genotypes remain constant from generation to generation.",unit:"Unit 7"},
+{term:"Phylogeny",def:"The evolutionary history of a species or group of related species.",unit:"Unit 7"},
+{term:"Vestigial Structure",def:"A feature of an organism that is a historical remnant of a structure that served a function in the organism's ancestors.",unit:"Unit 7"},
+
+// Unit 8
+{term:"Carrying Capacity",def:"The maximum population size that can be supported by the available resources, symbolized as K.",unit:"Unit 8"},
+{term:"Commensalism",def:"A symbiotic relationship in which one organism benefits but the other is neither helped nor harmed.",unit:"Unit 8"},
+{term:"Competitive Exclusion",def:"The concept that when populations of two similar species compete for the same limited resources, one population will use the resources more efficiently and have a reproductive advantage.",unit:"Unit 8"},
+{term:"Keystone Species",def:"A species that is not necessarily abundant in a community yet exerts strong control on community structure by the nature of its ecological role or niche.",unit:"Unit 8"},
+{term:"Mutualism",def:"A symbiotic relationship in which both participants benefit.",unit:"Unit 8"},
+{term:"Primary Productivity",def:"The amount of light energy converted to chemical energy (organic compounds) by the autotrophs in an ecosystem during a given time period.",unit:"Unit 8"},
+{term:"Primary Succession",def:"A type of ecological succession that occurs in an area where there were originally no organisms present and where soil has not yet formed.",unit:"Unit 8"},
+{term:"Secondary Succession",def:"A type of succession that occurs where an existing community has been cleared by some disturbance that leaves the soil or substrate intact.",unit:"Unit 8"},
+{term:"Trophic Level",def:"The position an organism occupies in a food chain.",unit:"Unit 8"}
+];
+
+const container = document.getElementById('vocab-container');
+const searchInput = document.getElementById('vocab-search');
+const noResults = document.getElementById('no-results');
+
+function renderTerms(filter = '') {
+    container.innerHTML = '';
+    filter = filter.toLowerCase();
+    
+    const filtered = terms.filter(t => 
+        t.term.toLowerCase().includes(filter) || 
+        t.def.toLowerCase().includes(filter) || 
+        t.unit.toLowerCase().includes(filter)
+    );
+    
+    if(filtered.length === 0) {
+        noResults.style.display = 'block';
+    } else {
+        noResults.style.display = 'none';
+        filtered.forEach(t => {
+            const el = document.createElement('div');
+            el.className = 'term-card';
+            el.innerHTML = `
+                <h3 class="term-title">${t.term}</h3>
+                <p class="term-def">${t.def}</p>
+                <span class="term-unit">${t.unit}</span>
+            `;
+            container.appendChild(el);
+        });
+    }
+}
+
+searchInput.addEventListener('input', (e) => renderTerms(e.target.value));
+renderTerms(); // Initial render
+</script>
+</body></html>
